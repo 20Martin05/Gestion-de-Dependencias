@@ -18,7 +18,7 @@ public final class CategoriasControlador {
         if (valor == null || valor.isBlank()) return "";
         for (ResourceBundle b : BUNDLES) {
             for (String c : Iconos.CLAVES_CATEGORIA) {
-                if (valor.equals(b.getString("cat." + c))) return c;
+                if (valor.equals(textoCategoria(b, c))) return c;
             }
         }
         return valor;
@@ -27,8 +27,34 @@ public final class CategoriasControlador {
     // Texto a mostrar en el idioma del bundle activo.
     public static String etiqueta(ResourceBundle activo, String valor) {
         String clave = clave(valor);
-        String k = "cat." + clave;
-        if (activo != null && activo.containsKey(k)) return activo.getString(k);
+        String k = claveCategoria(clave);
+        if (activo != null && k != null) return activo.getString(k);
         return valor == null ? "" : valor;
+    }
+
+    private static String textoCategoria(ResourceBundle bundle, String clave) {
+        return switch (clave) {
+            case "familia" -> bundle.getString("cat.familia");
+            case "amigos" -> bundle.getString("cat.amigos");
+            case "trabajo" -> bundle.getString("cat.trabajo");
+            case "universidad" -> bundle.getString("cat.universidad");
+            case "clientes" -> bundle.getString("cat.clientes");
+            case "emergencias" -> bundle.getString("cat.emergencias");
+            case "otros" -> bundle.getString("cat.otros");
+            default -> clave;
+        };
+    }
+
+    private static String claveCategoria(String clave) {
+        return switch (clave) {
+            case "familia" -> "cat.familia";
+            case "amigos" -> "cat.amigos";
+            case "trabajo" -> "cat.trabajo";
+            case "universidad" -> "cat.universidad";
+            case "clientes" -> "cat.clientes";
+            case "emergencias" -> "cat.emergencias";
+            case "otros" -> "cat.otros";
+            default -> null;
+        };
     }
 }
