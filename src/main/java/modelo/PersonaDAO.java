@@ -1,8 +1,15 @@
 package modelo;
 
+import com.google.gson.Gson;
+import com.google.gson.GsonBuilder;
+import com.google.gson.JsonParseException;
+import com.google.gson.reflect.TypeToken;
+
+import java.io.BufferedReader;
 import java.io.BufferedWriter;
 import java.io.File;
 import java.io.IOException;
+import java.lang.reflect.Type;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -16,86 +23,48 @@ import java.util.logging.Logger;
 public class PersonaDAO {
 	private static final Logger LOGGER = Logger.getLogger(PersonaDAO.class.getName());
 	private static final Path DATA_DIRECTORY = resolverDirectorioDatos();
-	private static final String CONTACTS_FILE = "tabla_contactos.csv";
-	private static final Object LOCK_EXPORTACION = new Object();
+	private static final String CONTACTS_JSON_FILE = "tabla_contactos.json";
 	private static final Object LOCK_ARCHIVO_MAESTRO = new Object();
+	private static final Type LISTA_PERSONAS = new TypeToken<List<Persona>>() {}.getType();
+	private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
 
-	private File archivo;
+	private final File archivo;
 	private final Persona persona;
 
 	public PersonaDAO(Persona persona) {
 		this.persona = persona;
-		this.archivo = DATA_DIRECTORY.toFile();
+		this.archivo = DATA_DIRECTORY.resolve(CONTACTS_JSON_FILE).toFile();
 		prepararArchivo();
 	}
 
 	private void prepararArchivo() {
 		synchronized (LOCK_ARCHIVO_MAESTRO) {
-			if (!archivo.exists()) {
-				if (!archivo.mkdirs() && !archivo.isDirectory()) {
-						LOGGER.severe("No se pudo crear el directorio de datos: " + archivo.getAbsolutePath());
-						return;
+			try {
+				Files.createDirectories(archivo.toPath().getParent());
+				if (Files.notExists(archivo.toPath())) {
+					Files.writeString(archivo.toPath(), "[]\n", StandardCharsets.UTF_8, StandardOpenOption.CREATE_NEW);
 				}
-			}
-			archivo = new File(archivo, CONTACTS_FILE);
-			if (!archivo.exists()) {
-				try {
-					if (!archivo.createNewFile() && !archivo.exists()) {
-						LOGGER.severe("No se pudo crear el archivo de contactos: " + archivo.getAbsolutePath());
-					}
-				} catch (IOException e) {
-					LOGGER.log(Level.SEVERE, "No se pudo crear el archivo de contactos", e);
-				}
+			} catch (IOException e) {
+				LOGGER.log(Level.SEVERE, "No se pudo preparar el archivo JSON de contactos", e);
 			}
 		}
 	}
 
 	public void escribirArchivo() throws IOException {
 		synchronized (LOCK_ARCHIVO_MAESTRO) {
-			try (BufferedWriter escribir = Files.newBufferedWriter(archivo.toPath(), StandardCharsets.UTF_8,
-					StandardOpenOption.CREATE, StandardOpenOption.APPEND)) {
-				escribir.write(persona.datosContacto());
-				escribir.newLine();
-			}
+			List<Persona> personas = leerArchivo();
+			personas.add(persona);
+			actualizarContactos(personas);
 		}
 	}
 
 	public List<Persona> leerArchivo() throws IOException {
 		synchronized (LOCK_ARCHIVO_MAESTRO) {
-			List<Persona> personas = new ArrayList<>();
-			if (!Files.exists(archivo.toPath())) {
-				return personas;
-			}
-			try (var lector = Files.newBufferedReader(archivo.toPath(), StandardCharsets.UTF_8)) {
-				String linea;
-				while ((linea = lector.readLine()) != null) {
-					if (linea.isBlank()) continue;
-					String[] partes = linea.split(";", -1);
-					if (partes.length >= 6) {
-						// Omitir cabecera si la primera columna no es un número (ej. "ID")
-						if (partes[0].equalsIgnoreCase("id") || !partes[0].matches("\\d+")) {
-							continue;
-						}
-						try {
-							Persona p = new Persona();
-							p.setId(Integer.parseInt(partes[0]));
-							p.setNombre(partes[1]);
-							p.setTelefono(partes[2]);
-							p.setEmail(partes[3]);
-							p.setCategoria(partes[4]);
-							p.setFavorito(Boolean.parseBoolean(partes[5]));
-							personas.add(p);
-						} catch (NumberFormatException e) {
-							LOGGER.log(Level.WARNING, "Línea corrupta omitida en CSV por ID inválido", e);
-						}
-					}
-				}
-			}
-			return personas;
+			return importarJSON(archivo);
 		}
 	}
 
-	private synchronized static Path resolverDirectorioDatos() {
+	private static Path resolverDirectorioDatos() {
 		Path rutaProyecto = Paths.get("src", "main", "resources", "files");
 		if (Files.isDirectory(rutaProyecto)) {
 			return rutaProyecto;
@@ -107,24 +76,35 @@ public class PersonaDAO {
 		synchronized (LOCK_ARCHIVO_MAESTRO) {
 			try (BufferedWriter escritor = Files.newBufferedWriter(archivo.toPath(), StandardCharsets.UTF_8,
 					StandardOpenOption.CREATE, StandardOpenOption.TRUNCATE_EXISTING)) {
-				for (Persona p : personas) {
-					escritor.write(p.datosContacto());
-					escritor.newLine();
-				}
+			GSON.toJson(personas, escritor);
+			escritor.newLine();
 			}
 		}
 	}
 
-	public void exportarCSV(File destino, List<Persona> lista) throws IOException {
-			synchronized (LOCK_EXPORTACION) {
-				try (BufferedWriter bw = Files.newBufferedWriter(destino.toPath(), StandardCharsets.UTF_8)) {
-					bw.write("ID;NOMBRE;TELÉFONO;EMAIL;CATEGORIA;FAVORITO");
-					bw.newLine();
-					for (Persona p : lista) {
-						bw.write(p.datosContacto());
-						bw.newLine();
-					}
-				}
+	public void exportarJSON(File destino, List<Persona> lista) throws IOException {
+		Path padre = destino.toPath().toAbsolutePath().getParent();
+		if (padre != null) Files.createDirectories(padre);
+		synchronized (LOCK_ARCHIVO_MAESTRO) {
+			try (BufferedWriter escritor = Files.newBufferedWriter(destino.toPath(), StandardCharsets.UTF_8,
+					StandardOpenOption.CREATE, StandardOpenOption.TRUNCATE_EXISTING)) {
+			GSON.toJson(lista, escritor);
+			escritor.newLine();
 			}
+		}
+	}
+
+	public List<Persona> importarJSON(File origen) throws IOException {
+		if (Files.notExists(origen.toPath())) {
+			return new ArrayList<>();
+		}
+		synchronized (LOCK_ARCHIVO_MAESTRO) {
+			try (BufferedReader lector = Files.newBufferedReader(origen.toPath(), StandardCharsets.UTF_8)) {
+				List<Persona> personas = GSON.fromJson(lector, LISTA_PERSONAS);
+				return personas != null ? personas : new ArrayList<>();
+			} catch (JsonParseException e) {
+				throw new IOException("El archivo JSON de contactos no tiene un formato válido", e);
+			}
+		}
 	}
 }

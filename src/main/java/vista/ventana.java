@@ -60,6 +60,8 @@ public class ventana extends VentanaUI {
 			btn_modificar.setText(bundle.getString("btn.modificar"));
 			btn_eliminar.setText(bundle.getString("btn.eliminar"));
 			btn_exportar.setText(bundle.getString("btn.exportar"));
+			btn_importar.setText(bundle.getString("btn.importar"));
+			btn_limpiar.setText(bundle.getString("btn.limpiar"));
 			btn_actualizar_estadisticas.setText(bundle.getString("btn.actualizar.estadisticas"));
 			btn_limpiar_estadisticas.setText(bundle.getString("btn.limpiar.estadisticas"));
 			btn_exportar_reporte.setText(bundle.getString("btn.exportar.reporte"));

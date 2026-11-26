@@ -20,6 +20,7 @@ import javax.swing.event.DocumentEvent;
 import javax.swing.event.DocumentListener;
 import javax.swing.event.ListSelectionEvent;
 import javax.swing.event.ListSelectionListener;
+import javax.swing.filechooser.FileNameExtensionFilter;
 
 import modelo.Persona;
 import modelo.PersonaDAO;
@@ -39,6 +40,9 @@ public class LogicaVentana implements ActionListener, ListSelectionListener, Ite
 	private BusquedaControlador busqueda;
 	private ExportacionControlador  exportacion;
 	private NotificacionControlador notificacion;
+	private ImportacionControlador importacion;
+	private int contactosImportados;
+	private int contactosExportados;
 	private String categoria = "";
 	private boolean favorito = false;
 
@@ -82,8 +86,9 @@ public class LogicaVentana implements ActionListener, ListSelectionListener, Ite
 
 	private void registrarEventos() {
 		for (JButton b : List.of(delegado.btn_add, delegado.btn_eliminar, delegado.btn_modificar,
-				delegado.btn_exportar, delegado.btn_actualizar_estadisticas,
-				delegado.btn_limpiar_estadisticas, delegado.btn_exportar_reporte)) {
+				delegado.btn_exportar, delegado.btn_importar, delegado.btn_limpiar,
+				delegado.btn_actualizar_estadisticas, delegado.btn_limpiar_estadisticas,
+				delegado.btn_exportar_reporte)) {
 			b.addActionListener(this);
 		}
 		delegado.cmb_categoria.addItemListener(this);
@@ -160,6 +165,7 @@ public class LogicaVentana implements ActionListener, ListSelectionListener, Ite
 		inputMap.put(KeyStroke.getKeyStroke(KeyEvent.VK_S, InputEvent.CTRL_DOWN_MASK), "guardarContacto");
 		inputMap.put(KeyStroke.getKeyStroke(KeyEvent.VK_G, InputEvent.CTRL_DOWN_MASK), "agregarContacto");
 		inputMap.put(KeyStroke.getKeyStroke(KeyEvent.VK_E, InputEvent.CTRL_DOWN_MASK), "exportarContacto");
+		inputMap.put(KeyStroke.getKeyStroke(KeyEvent.VK_I, InputEvent.CTRL_DOWN_MASK), "importarContacto");
 		inputMap.put(KeyStroke.getKeyStroke(KeyEvent.VK_F, InputEvent.CTRL_DOWN_MASK), "buscarContacto");
 		inputMap.put(KeyStroke.getKeyStroke(KeyEvent.VK_ESCAPE, 0), "clearSelectionAction");
 
@@ -167,6 +173,7 @@ public class LogicaVentana implements ActionListener, ListSelectionListener, Ite
 		actionMap.put("guardarContacto", accion(() -> delegado.btn_modificar.doClick()));
 		actionMap.put("agregarContacto", accion(() -> delegado.btn_add.doClick()));
 		actionMap.put("exportarContacto", accion(() -> delegado.btn_exportar.doClick()));
+		actionMap.put("importarContacto", accion(() -> delegado.btn_importar.doClick()));
 		actionMap.put("buscarContacto", accion(() -> {
 			delegado.txt_buscar.requestFocusInWindow();
 			delegado.txt_buscar.selectAll();
@@ -262,6 +269,11 @@ public class LogicaVentana implements ActionListener, ListSelectionListener, Ite
 			}
 		} else if (origen == delegado.btn_exportar) {
 			exportarLista();
+		} else if (origen == delegado.btn_importar) {
+			importarLista();
+		} else if (origen == delegado.btn_limpiar) {
+			limpiarCampos();
+			new NotificacionControlador(delegado, "msg.notificacion.campos.limpiados", t("msg.notificacion.campos.limpiados", "Campos limpiados con éxito")).start();
 		} else if (origen == delegado.btn_actualizar_estadisticas) {
 			mostrarReporte();
 			new NotificacionControlador(delegado, "msg.notificacion.estadisticas.actualizadas", t("msg.notificacion.estadisticas.actualizadas", "Estadísticas actualizadas con éxito")).start();
@@ -275,19 +287,60 @@ public class LogicaVentana implements ActionListener, ListSelectionListener, Ite
 
 	private void exportarLista() {
 		JFileChooser chooser = new JFileChooser();
-		chooser.setDialogTitle(t("dialog.exportar.titulo", "Exportar Contactos a CSV"));
-		chooser.setSelectedFile(new java.io.File("tabla_contactos.csv"));
+		chooser.setDialogTitle(t("dialog.exportar.titulo", "Exportar Contactos a JSON"));
+		chooser.setAcceptAllFileFilterUsed(false);
+		chooser.addChoosableFileFilter(new FileNameExtensionFilter("JSON (*.json)", "json"));
+		chooser.setSelectedFile(new java.io.File("tabla_contactos.json"));
 		if (chooser.showSaveDialog(delegado) != JFileChooser.APPROVE_OPTION) return;
 
 		File destino = chooser.getSelectedFile();
-		if (!destino.getName().toLowerCase().endsWith(".csv")) {
-			destino = new File(destino.getAbsolutePath() + ".csv");
+		if (!destino.getName().toLowerCase(java.util.Locale.ROOT).endsWith(".json")) {
+			String nombre = destino.getName();
+			if (nombre.matches("(?i).+\\.[^.]+$")) {
+				nombre = nombre.replaceFirst("(?i)\\.[^.]+$", ".json");
+			} else {
+				nombre += ".json";
+			}
+			destino = new File(destino.getParentFile(), nombre);
 		}
-		new ExportacionControlador(delegado, contactos.getContactos(), destino).execute();
+		new ExportacionControlador(delegado, contactos.getContactos(), destino, this::registrarExportacion).execute();
+	}
+
+	private void importarLista() {
+		JFileChooser chooser = new JFileChooser();
+		chooser.setDialogTitle(t("dialog.importar.titulo", "Importar Contactos desde JSON"));
+		chooser.setAcceptAllFileFilterUsed(false);
+		chooser.addChoosableFileFilter(new FileNameExtensionFilter("JSON (*.json)", "json"));
+		if (chooser.showOpenDialog(delegado) != JFileChooser.APPROVE_OPTION) return;
+
+		setAccionesContactosDisponibles(false);
+		importacion = new ImportacionControlador(delegado, contactos.getContactos(),
+				chooser.getSelectedFile(), this::registrarImportacion);
+		importacion.execute();
+	}
+
+	private void registrarImportacion(int cantidad) {
+		contactosImportados += cantidad;
+		refrescar();
+	}
+
+	private void registrarExportacion(int cantidad) {
+		contactosExportados += cantidad;
+		refrescar();
+	}
+
+	private void setAccionesContactosDisponibles(boolean disponibles) {
+		delegado.btn_add.setEnabled(disponibles);
+		delegado.btn_exportar.setEnabled(disponibles);
+		delegado.btn_importar.setEnabled(disponibles);
+		delegado.lst_contactos.setEnabled(disponibles);
+		boolean puedeSeleccionado = disponibles && delegado.lst_contactos.getSelectedRow() >= 0;
+		delegado.btn_modificar.setEnabled(puedeSeleccionado);
+		delegado.btn_eliminar.setEnabled(puedeSeleccionado);
 	}
 
 	private void exportarReporte() {
-		String contenido = reporte.generar(contactos.getContactos());
+		String contenido = reporte.generar(contactos.getContactos(), contactosImportados, contactosExportados);
 		JFileChooser chooser = new JFileChooser();
 		chooser.setDialogTitle(t("msg.reporte.exportar.titulo", "Exportar Reporte"));
 		chooser.setSelectedFile(new File("reporte_estadisticas.txt"));
@@ -323,7 +376,9 @@ public class LogicaVentana implements ActionListener, ListSelectionListener, Ite
 			delegado.txt_telefono.setText(p.getTelefono());
 			delegado.txt_email.setText(p.getEmail());
 			delegado.chb_favorito.setSelected(p.isFavorito());
-			delegado.cmb_categoria.setSelectedItem(p.getCategoria());
+			categoria = CategoriasControlador.etiqueta(delegado.getBundle(), p.getCategoria());
+			delegado.cmb_categoria.setSelectedItem(categoria);
+			favorito = p.isFavorito();
 		}
 	}
 
@@ -348,14 +403,14 @@ public class LogicaVentana implements ActionListener, ListSelectionListener, Ite
 	}
 
 	private void mostrarReporte() {
-		String texto = reporte.generar(contactos.getContactos());
+		String texto = reporte.generar(contactos.getContactos(), contactosImportados, contactosExportados);
 		delegado.tbl_estadisticas.setFont(new Font("Monospaced", Font.PLAIN, 12));
 		delegado.tbl_estadisticas.setText(texto);
 		delegado.tbl_estadisticas.setCaretPosition(0);
 	}
 
 	private void guardarReporte() {
-		String contenido = reporte.generar(contactos.getContactos());
+		String contenido = reporte.generar(contactos.getContactos(), contactosImportados, contactosExportados);
 		new SwingWorker<Void, Void>() {
 			@Override
 			protected Void doInBackground() throws Exception {

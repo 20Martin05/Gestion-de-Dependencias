@@ -1,15 +1,16 @@
 # Gestion-de-Dependencias
 
-Sistema de escritorio para la gestión CRUD de contactos con persistencia en archivos CSV, desarrollado en Java 21 con Java Swing, arquitectura MVC y compilación automatizada mediante Apache Maven.
+Sistema de escritorio para la gestión CRUD de contactos con persistencia en archivos JSON, desarrollado en Java 21 con Java Swing, arquitectura MVC y compilación automatizada mediante Apache Maven.
 
 ## Características principales
 
 * **Operaciones CRUD completas:** creación, lectura, modificación y eliminación de contactos con validación de campos (nombre, teléfono de 7 a 15 dígitos, correo electrónico válido, categoría y marca de favorito).
-* **Persistencia y exportación CSV:** almacenamiento automático en `tabla_contactos.csv` (separado por `;` en UTF-8) y exportación personalizada de la tabla a CSV mediante `JFileChooser`.
+* **Persistencia y exportación JSON:** almacenamiento automático en `tabla_contactos.json` y exportación personalizada de la tabla a JSON mediante `JFileChooser`.
+* **Importación JSON:** incorpora contactos de un archivo JSON existente y asigna identificadores nuevos para evitar colisiones.
 * **Búsqueda y ordenación en tiempo real:** filtrado asíncrono en segundo plano (`SwingWorker`) por nombre, teléfono, correo o categoría, junto con ordenación por columnas en la `JTable`.
 * **Internacionalización (i18n):** cambio dinámico de idioma entre **Español**, **English** y **Português** usando archivos `ResourceBundle` (`messages`).
 * **Informe estadístico:** cálculo automático de métricas (total de contactos, proporción de favoritos y distribución por categorías) con exportación a `.txt`.
-* **Experiencia de usuario:** diseño construido con IntelliJ GUI Designer, tema FlatLaf, iconos por categoría/acción, notificaciones en tiempo real, barra de progreso, menú contextual y atajos de teclado (`Ctrl+G`, `Ctrl+S`, `Supr`, `Ctrl+E`, `Ctrl+F`, `Esc`).
+* **Experiencia de usuario:** diseño construido con IntelliJ GUI Designer, tema FlatLaf, iconos por categoría/acción, notificaciones en tiempo real, barra de progreso, menú contextual y atajos de teclado (`Ctrl+G`, `Ctrl+S`, `Supr`, `Ctrl+E`, `Ctrl+I`, `Ctrl+F`, `Esc`).
 
 ## Estructura del proyecto
 
@@ -22,6 +23,7 @@ src/main/java/
 │   ├── ExportacionControlador.java
 │   ├── Iconos.java
 │   ├── IdiomaControlador.java
+│   ├── ImportacionControlador.java
 │   ├── LogicaVentana.java
 │   ├── NotificacionControlador.java
 │   ├── ReporteEstadisticas.java

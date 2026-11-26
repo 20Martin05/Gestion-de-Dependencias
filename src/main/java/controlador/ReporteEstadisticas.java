@@ -42,9 +42,11 @@ public class ReporteEstadisticas {
     }
 
     public String generar(List<Persona> lista) {
-        if (lista == null || lista.isEmpty()) {
-            return t("stats.vacio", "No hay contactos disponibles para generar el reporte.");
-        }
+        return generar(lista, 0, 0);
+    }
+
+    public String generar(List<Persona> lista, int importados, int exportados) {
+        if (lista == null) lista = List.of();
 
         int total = lista.size();
         int fav = 0;
@@ -64,19 +66,29 @@ public class ReporteEstadisticas {
         sb.append(LINEA_DOBLE).append("\n\n");
         sb.append(String.format("- %s: %d%n%n%n", t("stats.total.registrados", "TOTAL DE CONTACTOS REGISTRADOS"), total));
 
-        sb.append(LINEA_SIMPLE).append("\n");
-        sb.append("  ").append(t("stats.desglose.favoritos", "DESGLOSE POR ESTADO DE FAVORITOS")).append(":\n");
-        sb.append(LINEA_SIMPLE).append("\n");
-        sb.append(filaPorcentaje(t("stats.favoritos", "Favoritos"), 13, fav, total)).append("\n");
-        sb.append(filaPorcentaje(t("stats.no.favoritos", "No Favoritos"), 13, noFav, total)).append("\n\n");
+        if (total == 0) {
+            sb.append(t("stats.vacio", "No hay contactos disponibles para generar el reporte.")).append("\n\n");
+        } else {
+            sb.append(LINEA_SIMPLE).append("\n");
+            sb.append("  ").append(t("stats.desglose.favoritos", "DESGLOSE POR ESTADO DE FAVORITOS")).append(":\n");
+            sb.append(LINEA_SIMPLE).append("\n");
+            sb.append(filaPorcentaje(t("stats.favoritos", "Favoritos"), 13, fav, total)).append("\n");
+            sb.append(filaPorcentaje(t("stats.no.favoritos", "No Favoritos"), 13, noFav, total)).append("\n\n");
+
+            sb.append(LINEA_SIMPLE).append("\n");
+            sb.append("  ").append(t("stats.distribucion.categorias", "DISTRIBUCIÓN POR CATEGORÍAS")).append(":\n");
+            sb.append(LINEA_SIMPLE).append("\n");
+            for (Map.Entry<String, Integer> entry : porCategoria.entrySet()) {
+                sb.append(filaPorcentaje(entry.getKey(), 18, entry.getValue(), total)).append("\n");
+            }
+            sb.append("\n");
+        }
 
         sb.append(LINEA_SIMPLE).append("\n");
-        sb.append("  ").append(t("stats.distribucion.categorias", "DISTRIBUCIÓN POR CATEGORÍAS")).append(":\n");
+        sb.append("  ").append(t("stats.transferencias", "IMPORTACIÓN Y EXPORTACIÓN")).append(":\n");
         sb.append(LINEA_SIMPLE).append("\n");
-        for (Map.Entry<String, Integer> entry : porCategoria.entrySet()) {
-            sb.append(filaPorcentaje(entry.getKey(), 18, entry.getValue(), total)).append("\n");
-        }
-        sb.append("\n");
+        sb.append(String.format(locale, "- %s: %d%n", t("stats.importados", "Contactos importados en esta sesión"), importados));
+        sb.append(String.format(locale, "- %s: %d%n%n", t("stats.exportados", "Contactos exportados en esta sesión"), exportados));
 
         String fecha = LocalDateTime.now().format(
                 DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM, FormatStyle.MEDIUM).withLocale(locale));

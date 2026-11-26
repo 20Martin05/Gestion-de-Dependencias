@@ -35,6 +35,8 @@ public class Iconos {
                 delegado.btn_modificar, "modificar",
                 delegado.btn_eliminar, "eliminar",
                 delegado.btn_exportar, "exportar",
+                delegado.btn_importar, "exportar",
+                delegado.btn_limpiar, "limpiar",
                 delegado.btn_actualizar_estadisticas, "actualizar",
                 delegado.btn_limpiar_estadisticas, "limpiar",
                 delegado.btn_exportar_reporte, "exportar"

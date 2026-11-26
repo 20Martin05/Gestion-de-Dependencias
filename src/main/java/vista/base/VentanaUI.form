@@ -10,7 +10,7 @@
     </properties>
     <border type="none"/>
     <children>
-      <grid id="panelContactos" binding="panelContactos" layout-manager="GridLayoutManager" row-count="6" column-count="4" same-size-horizontally="false" same-size-vertically="false" hgap="8" vgap="8">
+      <grid id="panelContactos" binding="panelContactos" layout-manager="GridLayoutManager" row-count="7" column-count="4" same-size-horizontally="false" same-size-vertically="false" hgap="8" vgap="8">
         <margin top="14" left="14" bottom="14" right="14"/>
         <constraints>
           <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false">
@@ -184,9 +184,34 @@
               <font name="Segoe UI" size="13" style="0"/>
             </properties>
           </component>
+          <component id="btn_importar_id" class="javax.swing.JButton" binding="btn_importar">
+            <constraints>
+              <grid row="4" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                <preferred-size width="125" height="36"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-16766215"/>
+              <font name="Segoe UI" size="12" style="1"/>
+              <foreground color="-1"/>
+              <text value="IMPORTAR"/>
+            </properties>
+          </component>
+          <component id="btn_limpiar_campos_id" class="javax.swing.JButton" binding="btn_limpiar">
+            <constraints>
+              <grid row="4" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                <preferred-size width="125" height="36"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-2816263"/>
+              <font name="Segoe UI" size="12" style="1"/>
+              <text value="LIMPIAR"/>
+            </properties>
+          </component>
           <component id="barra_id" class="javax.swing.JProgressBar" binding="barra">
             <constraints>
-              <grid row="4" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+              <grid row="5" column="0" row-span="1" col-span="4" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
             </constraints>
             <properties>
               <background color="-1776412"/>
@@ -197,7 +222,7 @@
           </component>
           <scrollpane id="scrLista" binding="scrLista">
             <constraints>
-              <grid row="5" column="0" row-span="1" col-span="4" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false">
+              <grid row="6" column="0" row-span="1" col-span="4" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false">
                 <preferred-size width="-1" height="420"/>
               </grid>
             </constraints>

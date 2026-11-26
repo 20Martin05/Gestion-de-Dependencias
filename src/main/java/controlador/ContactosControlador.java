@@ -76,7 +76,7 @@ public class ContactosControlador {
             return true;
         } catch (IOException ex) {
             LOGGER.log(Level.SEVERE, "Fallo al escribir en disco el nuevo contacto", ex);
-            error(t("msg.error.guardar", "Error al guardar el contacto: ") + ex.getMessage());
+            error(t("msg.error.guardar", "Error al guardar el contacto:") + " " + ex.getMessage());
             return false;
         }
     }

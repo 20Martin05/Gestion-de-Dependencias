@@ -9,23 +9,26 @@ import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.ExecutionException;
+import java.util.function.IntConsumer;
 
 public class ExportacionControlador extends SwingWorker<Void, Void> {
 
     private final ventana delegado;
     private final List<Persona> contactos;
     private final File archivo;
+    private final IntConsumer alCompletar;
 
-    public ExportacionControlador(ventana delegado, List<Persona> contactos, File archivo) {
+    public ExportacionControlador(ventana delegado, List<Persona> contactos, File archivo, IntConsumer alCompletar) {
         this.delegado = delegado;
         this.contactos = new ArrayList<>(contactos);
         this.archivo = archivo;
+        this.alCompletar = alCompletar;
     }
 
     @Override
     protected Void doInBackground() throws Exception {
         PersonaDAO persona = new PersonaDAO(new Persona());
-        persona.exportarCSV(archivo, contactos);
+        persona.exportarJSON(archivo, contactos);
         return null;
     }
 
@@ -33,6 +36,7 @@ public class ExportacionControlador extends SwingWorker<Void, Void> {
     protected void done() {
         try {
             get();
+            if (alCompletar != null) alCompletar.accept(contactos.size());
             new NotificacionControlador(this.delegado, "msg.notificacion.exportado", "Exportación completada con éxito").start();
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();

@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 1,
+    "nombre": "Renata Villacis",
+    "telefono": "0939182736",
+    "email": "renata.villacis39@gmail.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 2,
+    "nombre": "EMILIANO SALAZAR",
+    "telefono": "0925381476",
+    "email": "emi.salazar25@hotmail.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 3,
+    "nombre": "Antonia Cardenas",
+    "telefono": "0981726354",
+    "email": "antonia.cardenas81@outlook.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 4,
+    "nombre": "Dante Calderon",
+    "telefono": "0946281937",
+    "email": "dante.calderon46@yahoo.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 5,
+    "nombre": "Regina Pazmino",
+    "telefono": "0972538164",
+    "email": "regina.paz72@icloud.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 6,
+    "nombre": "Vicente Borja",
+    "telefono": "0951627384",
+    "email": "vicente.borja51@gmail.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 7,
+    "nombre": "Isabela Yanez",
+    "telefono": "0938291475",
+    "email": "isabela.yanez38@hotmail.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 8,
+    "nombre": "Alonso Quevedo",
+    "telefono": "0962538174",
+    "email": "alonso.quevedo62@outlook.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 9,
+    "nombre": "Catalina Medina",
+    "telefono": "0919283746",
+    "email": "catalina.medina19@yahoo.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 10,
+    "nombre": "Esteban Encalada",
+    "telefono": "0983726154",
+    "email": "esteban.encalada83@icloud.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 11,
+    "nombre": "Mariana Ribadeneira",
+    "telefono": "0945182736",
+    "email": "mariana.ribadeneira45@gmail.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 12,
+    "nombre": "Guillermo Jaramillo",
+    "telefono": "0976253819",
+    "email": "guillermo.jaramillo76@hotmail.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 13,
+    "nombre": "Jimena Arellano",
+    "telefono": "0921837465",
+    "email": "jimena.arellano21@outlook.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 14,
+    "nombre": "Felipe Mosquera",
+    "telefono": "0953728194",
+    "email": "felipe.mosquera53@yahoo.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 15,
+    "nombre": "Paula Heredia",
+    "telefono": "0986253174",
+    "email": "paula.heredia86@icloud.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 16,
+    "nombre": "Agustin Carvajal",
+    "telefono": "0931827465",
+    "email": "agustin.carvajal31@gmail.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 17,
+    "nombre": "Martina Bustamante",
+    "telefono": "0964528173",
+    "email": "martina.bustamante64@hotmail.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 18,
+    "nombre": "Bruno Leon",
+    "telefono": "0927381946",
+    "email": "bruno.leon27@outlook.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 19,
+    "nombre": "Julieta Tapia",
+    "telefono": "0971829345",
+    "email": "julieta.tapia71@yahoo.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 20,
+    "nombre": "Manuel Zuniga",
+    "telefono": "0948372615",
+    "email": "manuel.zuniga48@icloud.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 21,
+    "nombre": "Florencia Paredes",
+    "telefono": "0916253847",
+    "email": "florencia.paredes16@gmail.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 22,
+    "nombre": "Simon Mejia",
+    "telefono": "0985471263",
+    "email": "simon.mejia85@hotmail.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 23,
+    "nombre": "Emilia Pineda",
+    "telefono": "0932817465",
+    "email": "emilia.pineda32@outlook.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 24,
+    "nombre": "Luciano Saenz",
+    "telefono": "0961728394",
+    "email": "luciano.saenz61@yahoo.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 25,
+    "nombre": "Agustina Viteri",
+    "telefono": "0924153872",
+    "email": "agustina.viteri24@icloud.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 26,
+    "nombre": "Gael Proano",
+    "telefono": "0975382194",
+    "email": "gael.proano75@gmail.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 27,
+    "nombre": "Paulina Granda",
+    "telefono": "0941829365",
+    "email": "paulina.granda41@hotmail.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 28,
+    "nombre": "Luciano Cordova",
+    "telefono": "0917283945",
+    "email": "luciano.cordova17@outlook.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 29,
+    "nombre": "Delfina Celi",
+    "telefono": "0983652174",
+    "email": "delfina.celi83@yahoo.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 30,
+    "nombre": "Maximiliano Mendieta",
+    "telefono": "0952183746",
+    "email": "maximiliano.mendieta52@icloud.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 31,
+    "nombre": "Catalina Erazo",
+    "telefono": "0936251847",
+    "email": "catalina.erazo36@gmail.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 32,
+    "nombre": "Thiago Benites",
+    "telefono": "0974182635",
+    "email": "thiago.benites74@hotmail.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 33,
+    "nombre": "Amalia Lalama",
+    "telefono": "0915382746",
+    "email": "amalia.lalama15@outlook.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 34,
+    "nombre": "Santino Paz",
+    "telefono": "0982736415",
+    "email": "santino.paz82@yahoo.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 35,
+    "nombre": "Bianca Montalvo",
+    "telefono": "0947182395",
+    "email": "bianca.montalvo47@icloud.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 36,
+    "nombre": "Cristobal Chiriboga",
+    "telefono": "0926381547",
+    "email": "cristobal.chiriboga26@gmail.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 37,
+    "nombre": "Maite Narvaez",
+    "telefono": "0961823947",
+    "email": "maite.narvaez61@hotmail.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 38,
+    "nombre": "Lorenzo Veintimilla",
+    "telefono": "0935281746",
+    "email": "lorenzo.veintimilla35@outlook.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 39,
+    "nombre": "Sara Cazar",
+    "telefono": "0978362154",
+    "email": "sara.cazar78@yahoo.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 40,
+    "nombre": "Bautista Laso",
+    "telefono": "0914273859",
+    "email": "bautista.laso14@icloud.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 41,
+    "nombre": "Zoe Plaza",
+    "telefono": "0953821746",
+    "email": "zoe.plaza53@gmail.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 42,
+    "nombre": "Francisco Riofrio",
+    "telefono": "0928173645",
+    "email": "francisco.riofrio28@hotmail.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 43,
+    "nombre": "Emma Cordova",
+    "telefono": "0967382154",
+    "email": "emma.cordova67@outlook.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 44,
+    "nombre": "Dominic Davila",
+    "telefono": "0942538176",
+    "email": "dominic.davila42@yahoo.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 45,
+    "nombre": "Renata Maldonado",
+    "telefono": "0918362547",
+    "email": "renata.maldonado18@icloud.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 46,
+    "nombre": "Vicente Falconi",
+    "telefono": "0983172645",
+    "email": "vicente.falconi83@gmail.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 47,
+    "nombre": "Constanza Arrobo",
+    "telefono": "0934281756",
+    "email": "constanza.arrobo34@hotmail.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 48,
+    "nombre": "Ignacio Hidalgo",
+    "telefono": "0972538164",
+    "email": "ignacio.hidalgo72@outlook.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 49,
+    "nombre": "Julieta Cevallos",
+    "telefono": "0916382745",
+    "email": "julieta.cevallos16@yahoo.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 50,
+    "nombre": "Gael Lasso",
+    "telefono": "0954182736",
+    "email": "gael.lasso54@icloud.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 51,
+    "nombre": "Valeria Naranjo",
+    "telefono": "0927364185",
+    "email": "valeria.naranjo27@gmail.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 52,
+    "nombre": "Joaquin Gallegos",
+    "telefono": "0968253174",
+    "email": "joaquin.gallegos68@hotmail.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 53,
+    "nombre": "Isabella Banderas",
+    "telefono": "0931726485",
+    "email": "isabella.banderas31@outlook.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 54,
+    "nombre": "Mateo Egas",
+    "telefono": "0974281536",
+    "email": "mateo.egas74@yahoo.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 55,
+    "nombre": "Lucia Mantilla",
+    "telefono": "0915382647",
+    "email": "lucia.mantilla15@icloud.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 56,
+    "nombre": "Sebastian Andrade",
+    "telefono": "0982631547",
+    "email": "sebastian.andrade82@gmail.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 57,
+    "nombre": "Antonia Albornoz",
+    "telefono": "0943182756",
+    "email": "antonia.albornoz43@hotmail.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 58,
+    "nombre": "Emiliano Burbano",
+    "telefono": "0965281734",
+    "email": "emiliano.burbano65@outlook.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 59,
+    "nombre": "Regina Bustos",
+    "telefono": "0921738465",
+    "email": "regina.bustos21@yahoo.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 60,
+    "nombre": "Dante Cardenas",
+    "telefono": "0973821546",
+    "email": "dante.cardenas73@icloud.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 61,
+    "nombre": "Catalina Cornejo",
+    "telefono": "0914283756",
+    "email": "catalina.cornejo14@gmail.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 62,
+    "nombre": "Alonso Espinel",
+    "telefono": "0958372164",
+    "email": "alonso.espinel58@hotmail.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 63,
+    "nombre": "Mariana Garces",
+    "telefono": "0932641875",
+    "email": "mariana.garces32@outlook.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 64,
+    "nombre": "Guillermo Granda",
+    "telefono": "0961728354",
+    "email": "guillermo.granda61@yahoo.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 65,
+    "nombre": "Jimena Latorre",
+    "telefono": "0925381647",
+    "email": "jimena.latorre25@icloud.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 66,
+    "nombre": "Felipe Moncayo",
+    "telefono": "0984153726",
+    "email": "felipe.moncayo84@gmail.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 67,
+    "nombre": "Paula Noboa",
+    "telefono": "0938271645",
+    "email": "paula.noboa38@hotmail.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 68,
+    "nombre": "Agustin Ponce",
+    "telefono": "0971638254",
+    "email": "agustin.ponce71@outlook.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 69,
+    "nombre": "Martina Rivadeneira",
+    "telefono": "0915283746",
+    "email": "martina.rivadeneira15@yahoo.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 70,
+    "nombre": "Bruno Saa",
+    "telefono": "0963728154",
+    "email": "bruno.saa63@icloud.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 71,
+    "nombre": "Florencia Solorzano",
+    "telefono": "0924183756",
+    "email": "florencia.solorzano24@gmail.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 72,
+    "nombre": "Simon Valdivieso",
+    "telefono": "0982631745",
+    "email": "simon.valdivieso82@hotmail.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 73,
+    "nombre": "Emilia Zevallos",
+    "telefono": "0945182637",
+    "email": "emilia.zevallos45@outlook.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 74,
+    "nombre": "Luciano Aguirre",
+    "telefono": "0971826354",
+    "email": "luciano.aguirre71@yahoo.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 75,
+    "nombre": "Agustina Barona",
+    "telefono": "0916382547",
+    "email": "agustina.barona16@icloud.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 76,
+    "nombre": "Gael Carbo",
+    "telefono": "0953281746",
+    "email": "gael.carbo53@gmail.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 77,
+    "nombre": "Paulina Donoso",
+    "telefono": "0928173654",
+    "email": "paulina.donoso28@hotmail.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 78,
+    "nombre": "Delfina Fiallos",
+    "telefono": "0964728135",
+    "email": "delfina.fiallos64@outlook.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 79,
+    "nombre": "Maximiliano Galarza",
+    "telefono": "0931528476",
+    "email": "maximiliano.galarza31@yahoo.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 80,
+    "nombre": "Amalia Larrea",
+    "telefono": "0975382614",
+    "email": "amalia.larrea75@icloud.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 81,
+    "nombre": "Santino Maldonado",
+    "telefono": "0918273654",
+    "email": "santino.maldonado18@gmail.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 82,
+    "nombre": "Bianca Molina",
+    "telefono": "0982631547",
+    "email": "bianca.molina82@hotmail.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 83,
+    "nombre": "Cristobal Ortiz",
+    "telefono": "0943728156",
+    "email": "cristobal.ortiz43@outlook.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 84,
+    "nombre": "Maite Paz",
+    "telefono": "0961827345",
+    "email": "maite.paz61@yahoo.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 85,
+    "nombre": "Lorenzo Quevedo",
+    "telefono": "0925381746",
+    "email": "lorenzo.quevedo25@icloud.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 86,
+    "nombre": "Sara Riofrio",
+    "telefono": "0974182635",
+    "email": "sara.riofrio74@gmail.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 87,
+    "nombre": "Bautista Salazar",
+    "telefono": "0913628475",
+    "email": "bautista.salazar13@hotmail.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 88,
+    "nombre": "Zoe Tapia",
+    "telefono": "0958273614",
+    "email": "zoe.tapia58@outlook.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 89,
+    "nombre": "Francisco Urrutia",
+    "telefono": "0932184756",
+    "email": "francisco.urrutia32@yahoo.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 90,
+    "nombre": "Emma Viteri",
+    "telefono": "0971638245",
+    "email": "emma.viteri71@icloud.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 91,
+    "nombre": "Dominic Yepez",
+    "telefono": "0948273615",
+    "email": "dominic.yepez48@gmail.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 92,
+    "nombre": "Vicente Zuniga",
+    "telefono": "0915382746",
+    "email": "vicente.zuniga15@hotmail.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 93,
+    "nombre": "Constanza Benalcazar",
+    "telefono": "0962817345",
+    "email": "constanza.benalcazar62@outlook.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 94,
+    "nombre": "Ignacio Borja",
+    "telefono": "0937182645",
+    "email": "ignacio.borja37@yahoo.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 95,
+    "nombre": "Julieta Cardenas",
+    "telefono": "0984253176",
+    "email": "julieta.cardenas84@icloud.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 96,
+    "nombre": "Gael Cornejo",
+    "telefono": "0921837465",
+    "email": "gael.cornejo21@gmail.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 97,
+    "nombre": "Valeria Espinel",
+    "telefono": "0953728194",
+    "email": "valeria.espinel53@hotmail.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 98,
+    "nombre": "Joaquin Garces",
+    "telefono": "0976253841",
+    "email": "joaquin.garces76@outlook.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 99,
+    "nombre": "Isabella Granda",
+    "telefono": "0918273645",
+    "email": "isabella.granda18@yahoo.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 100,
+    "nombre": "Mateo Latorre",
+    "telefono": "0943182756",
+    "email": "mateo.latorre43@icloud.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 101,
+    "nombre": "Lucia Moncayo",
+    "telefono": "0985372614",
+    "email": "lucia.moncayo85@gmail.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 102,
+    "nombre": "Sebastian Noboa",
+    "telefono": "0932641875",
+    "email": "sebastian.noboa32@hotmail.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 103,
+    "nombre": "Antonia Ponce",
+    "telefono": "0961728345",
+    "email": "antonia.ponce61@outlook.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 104,
+    "nombre": "Emiliano Rivadeneira",
+    "telefono": "0925381746",
+    "email": "emiliano.rivadeneira25@yahoo.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 105,
+    "nombre": "Regina Saa",
+    "telefono": "0974182635",
+    "email": "regina.saa74@icloud.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 106,
+    "nombre": "Dante Solorzano",
+    "telefono": "0913628475",
+    "email": "dante.solorzano13@gmail.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 107,
+    "nombre": "Catalina Valdivieso",
+    "telefono": "0958273614",
+    "email": "catalina.valdivieso58@hotmail.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 108,
+    "nombre": "Alonso Zevallos",
+    "telefono": "0932184756",
+    "email": "alonso.zevallos32@outlook.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 109,
+    "nombre": "Mariana Aguirre",
+    "telefono": "0971638245",
+    "email": "mariana.aguirre71@yahoo.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 110,
+    "nombre": "Guillermo Barona",
+    "telefono": "0948273615",
+    "email": "guillermo.barona48@icloud.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 111,
+    "nombre": "Jimena Carbo",
+    "telefono": "0915382746",
+    "email": "jimena.carbo15@gmail.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 112,
+    "nombre": "Felipe Donoso",
+    "telefono": "0962817345",
+    "email": "felipe.donoso62@hotmail.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 113,
+    "nombre": "Paula Fiallos",
+    "telefono": "0937182645",
+    "email": "paula.fiallos37@outlook.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 114,
+    "nombre": "Agustin Galarza",
+    "telefono": "0984253176",
+    "email": "agustin.galarza84@yahoo.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 115,
+    "nombre": "Martina Larrea",
+    "telefono": "0921837465",
+    "email": "martina.larrea21@icloud.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 116,
+    "nombre": "Bruno Maldonado",
+    "telefono": "0953728194",
+    "email": "bruno.maldonado53@gmail.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 117,
+    "nombre": "Florencia Molina",
+    "telefono": "0976253841",
+    "email": "florencia.molina76@hotmail.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 118,
+    "nombre": "Simon Ortiz",
+    "telefono": "0918273645",
+    "email": "simon.ortiz18@outlook.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 119,
+    "nombre": "Emilia Paz",
+    "telefono": "0943182756",
+    "email": "emilia.paz43@yahoo.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 120,
+    "nombre": "Luciano Quevedo",
+    "telefono": "0985372614",
+    "email": "luciano.quevedo85@icloud.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 121,
+    "nombre": "Agustina Riofrio",
+    "telefono": "0932641875",
+    "email": "agustina.riofrio32@gmail.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 122,
+    "nombre": "Gael Salazar",
+    "telefono": "0961728345",
+    "email": "gael.salazar61@hotmail.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 123,
+    "nombre": "Paulina Tapia",
+    "telefono": "0925381746",
+    "email": "paulina.tapia25@outlook.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 124,
+    "nombre": "Delfina Urrutia",
+    "telefono": "0974182635",
+    "email": "delfina.urrutia74@yahoo.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 125,
+    "nombre": "Maximiliano Viteri",
+    "telefono": "0913628475",
+    "email": "maximiliano.viteri13@icloud.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 126,
+    "nombre": "Amalia Yepez",
+    "telefono": "0958273614",
+    "email": "amalia.yepez58@gmail.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 127,
+    "nombre": "Santino Zuniga",
+    "telefono": "0932184756",
+    "email": "santino.zuniga32@hotmail.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 128,
+    "nombre": "Bianca Benalcazar",
+    "telefono": "0971638245",
+    "email": "bianca.benalcazar71@outlook.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 129,
+    "nombre": "Cristobal Borja",
+    "telefono": "0948273615",
+    "email": "cristobal.borja48@yahoo.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 130,
+    "nombre": "Maite Cardenas",
+    "telefono": "0915382746",
+    "email": "maite.cardenas15@icloud.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 131,
+    "nombre": "Lorenzo Cornejo",
+    "telefono": "0962817345",
+    "email": "lorenzo.cornejo62@gmail.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 132,
+    "nombre": "Sara Espinel",
+    "telefono": "0937182645",
+    "email": "sara.espinel37@hotmail.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 133,
+    "nombre": "Bautista Garces",
+    "telefono": "0984253176",
+    "email": "bautista.garces84@outlook.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 134,
+    "nombre": "Zoe Granda",
+    "telefono": "0921837465",
+    "email": "zoe.granda21@yahoo.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 135,
+    "nombre": "Francisco Latorre",
+    "telefono": "0953728194",
+    "email": "francisco.latorre53@icloud.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 136,
+    "nombre": "Emma Moncayo",
+    "telefono": "0976253841",
+    "email": "emma.moncayo76@gmail.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 137,
+    "nombre": "Dominic Noboa",
+    "telefono": "0918273645",
+    "email": "dominic.noboa18@hotmail.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 138,
+    "nombre": "Vicente Ponce",
+    "telefono": "0943182756",
+    "email": "vicente.ponce43@outlook.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 139,
+    "nombre": "Constanza Rivadeneira",
+    "telefono": "0985372614",
+    "email": "constanza.rivadeneira85@yahoo.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 140,
+    "nombre": "Ignacio Saa",
+    "telefono": "0932641875",
+    "email": "ignacio.saa32@icloud.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 141,
+    "nombre": "Julieta Solorzano",
+    "telefono": "0961728345",
+    "email": "julieta.solorzano61@gmail.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 142,
+    "nombre": "Gael Valdivieso",
+    "telefono": "0925381746",
+    "email": "gael.valdivieso25@hotmail.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 143,
+    "nombre": "Valeria Zevallos",
+    "telefono": "0974182635",
+    "email": "valeria.zevallos74@outlook.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 144,
+    "nombre": "Joaquin Aguirre",
+    "telefono": "0913628475",
+    "email": "joaquin.aguirre13@yahoo.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 145,
+    "nombre": "Isabella Barona",
+    "telefono": "0958273614",
+    "email": "isabella.barona58@icloud.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 146,
+    "nombre": "Mateo Carbo",
+    "telefono": "0932184756",
+    "email": "mateo.carbo32@gmail.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 147,
+    "nombre": "Lucia Donoso",
+    "telefono": "0971638245",
+    "email": "lucia.donoso71@hotmail.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 148,
+    "nombre": "Sebastian Fiallos",
+    "telefono": "0948273615",
+    "email": "sebastian.fiallos48@outlook.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 149,
+    "nombre": "Antonia Galarza",
+    "telefono": "0915382746",
+    "email": "antonia.galarza15@yahoo.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 150,
+    "nombre": "Emiliano Larrea",
+    "telefono": "0962817345",
+    "email": "emiliano.larrea62@icloud.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 151,
+    "nombre": "Regina Molina",
+    "telefono": "0937182645",
+    "email": "regina.molina37@gmail.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 152,
+    "nombre": "Dante Ortiz",
+    "telefono": "0984253176",
+    "email": "dante.ortiz84@hotmail.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 153,
+    "nombre": "Catalina Paz",
+    "telefono": "0921837465",
+    "email": "catalina.paz21@outlook.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 154,
+    "nombre": "Alonso Quevedo",
+    "telefono": "0953728194",
+    "email": "alonso.quevedo53@yahoo.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 155,
+    "nombre": "Mariana Riofrio",
+    "telefono": "0976253841",
+    "email": "mariana.riofrio76@icloud.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 156,
+    "nombre": "Guillermo Salazar",
+    "telefono": "0918273645",
+    "email": "guillermo.salazar18@gmail.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 157,
+    "nombre": "Jimena Tapia",
+    "telefono": "0943182756",
+    "email": "jimena.tapia43@hotmail.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 158,
+    "nombre": "Felipe Urrutia",
+    "telefono": "0985372614",
+    "email": "felipe.urrutia85@outlook.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 159,
+    "nombre": "Paula Viteri",
+    "telefono": "0932641875",
+    "email": "paula.viteri32@yahoo.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 160,
+    "nombre": "Agustin Yepez",
+    "telefono": "0961728345",
+    "email": "agustin.yepez61@icloud.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 161,
+    "nombre": "Martina Zuniga",
+    "telefono": "0925381746",
+    "email": "martina.zuniga25@gmail.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 162,
+    "nombre": "Bruno Benalcazar",
+    "telefono": "0974182635",
+    "email": "bruno.benalcazar74@hotmail.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 163,
+    "nombre": "Florencia Borja",
+    "telefono": "0913628475",
+    "email": "florencia.borja13@outlook.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 164,
+    "nombre": "Simon Cardenas",
+    "telefono": "0958273614",
+    "email": "simon.cardenas58@yahoo.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 165,
+    "nombre": "Emilia Cornejo",
+    "telefono": "0932184756",
+    "email": "emilia.cornejo32@icloud.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 166,
+    "nombre": "Luciano Espinel",
+    "telefono": "0971638245",
+    "email": "luciano.espinel71@gmail.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 167,
+    "nombre": "Agustina Garces",
+    "telefono": "0948273615",
+    "email": "agustina.garces48@hotmail.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 168,
+    "nombre": "Gael Granda",
+    "telefono": "0915382746",
+    "email": "gael.granda15@outlook.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 169,
+    "nombre": "Paulina Latorre",
+    "telefono": "0962817345",
+    "email": "paulina.latorre62@yahoo.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 170,
+    "nombre": "Delfina Moncayo",
+    "telefono": "0937182645",
+    "email": "delfina.moncayo37@icloud.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 171,
+    "nombre": "Maximiliano Noboa",
+    "telefono": "0984253176",
+    "email": "maximiliano.noboa84@gmail.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 172,
+    "nombre": "Amalia Ponce",
+    "telefono": "0921837465",
+    "email": "amalia.ponce21@hotmail.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 173,
+    "nombre": "Santino Rivadeneira",
+    "telefono": "0953728194",
+    "email": "santino.rivadeneira53@outlook.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 174,
+    "nombre": "Bianca Saa",
+    "telefono": "0976253841",
+    "email": "bianca.saa76@yahoo.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 175,
+    "nombre": "Cristobal Solorzano",
+    "telefono": "0918273645",
+    "email": "cristobal.solorzano18@icloud.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 176,
+    "nombre": "Maite Valdivieso",
+    "telefono": "0943182756",
+    "email": "maite.valdivieso43@gmail.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 177,
+    "nombre": "Lorenzo Zevallos",
+    "telefono": "0985372614",
+    "email": "lorenzo.zevallos85@hotmail.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 178,
+    "nombre": "Sara Aguirre",
+    "telefono": "0932641875",
+    "email": "sara.aguirre32@outlook.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 179,
+    "nombre": "Bautista Barona",
+    "telefono": "0961728345",
+    "email": "bautista.barona61@yahoo.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 180,
+    "nombre": "Zoe Carbo",
+    "telefono": "0925381746",
+    "email": "zoe.carbo25@icloud.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 181,
+    "nombre": "Francisco Donoso",
+    "telefono": "0974182635",
+    "email": "francisco.donoso74@gmail.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 182,
+    "nombre": "Emma Fiallos",
+    "telefono": "0913628475",
+    "email": "emma.fiallos13@hotmail.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 183,
+    "nombre": "Dominic Galarza",
+    "telefono": "0958273614",
+    "email": "dominic.galarza58@outlook.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 184,
+    "nombre": "Vicente Larrea",
+    "telefono": "0932184756",
+    "email": "vicente.larrea32@yahoo.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 185,
+    "nombre": "Constanza Molina",
+    "telefono": "0971638245",
+    "email": "constanza.molina71@icloud.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 186,
+    "nombre": "Ignacio Ortiz",
+    "telefono": "0948273615",
+    "email": "ignacio.ortiz48@gmail.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "id": 187,
+    "nombre": "Julieta Paz",
+    "telefono": "0915382746",
+    "email": "julieta.paz15@hotmail.com",
+    "categoria": "Universidad",
+    "favorito": false
+  },
+  {
+    "id": 188,
+    "nombre": "Gael Quevedo",
+    "telefono": "0962817345",
+    "email": "gael.quevedo62@outlook.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "id": 189,
+    "nombre": "Valeria Riofrio",
+    "telefono": "0937182645",
+    "email": "valeria.riofrio37@yahoo.com",
+    "categoria": "Emergencias",
+    "favorito": false
+  },
+  {
+    "id": 190,
+    "nombre": "Joaquin Salazar",
+    "telefono": "0984253176",
+    "email": "joaquin.salazar84@icloud.com",
+    "categoria": "Clientes",
+    "favorito": true
+  },
+  {
+    "id": 191,
+    "nombre": "Isabella Tapia",
+    "telefono": "0921837465",
+    "email": "isabella.tapia21@gmail.com",
+    "categoria": "Otros",
+    "favorito": false
+  },
+  {
+    "id": 192,
+    "nombre": "Mateo Urrutia",
+    "telefono": "0953728194",
+    "email": "mateo.urrutia53@hotmail.com",
+    "categoria": "Familia",
+    "favorito": true
+  },
+  {
+    "id": 193,
+    "nombre": "Lucia Viteri",
+    "telefono": "0976253841",
+    "email": "lucia.viteri76@outlook.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "id": 194,
+    "nombre": "Sebastian Yepez",
+    "telefono": "0918273645",
+    "email": "sebastian.yepez18@yahoo.com",
+    "categoria": "Universidad",
+    "favorito": true
+  },
+  {
+    "id": 195,
+    "nombre": "Antonia Zuniga",
+    "telefono": "0943182756",
+    "email": "antonia.zuniga43@icloud.com",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "id": 196,
+    "nombre": "Emiliano Benalcazar",
+    "telefono": "0981526374",
+    "email": "emiliano.benalcazar81@gmail.com",
+    "categoria": "Emergencias",
+    "favorito": true
+  },
+  {
+    "id": 197,
+    "nombre": "Regina Borja",
+    "telefono": "0936251487",
+    "email": "regina.borja36@hotmail.com",
+    "categoria": "Clientes",
+    "favorito": false
+  },
+  {
+    "id": 198,
+    "nombre": "Dante Cardenas",
+    "telefono": "0974185263",
+    "email": "dante.cardenas74@outlook.com",
+    "categoria": "Otros",
+    "favorito": true
+  },
+  {
+    "id": 199,
+    "nombre": "Catalina Cornejo",
+    "telefono": "0915384726",
+    "email": "catalina.cornejo15@yahoo.com",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "id": 200,
+    "nombre": "Alonso Espinel",
+    "telefono": "0952817364",
+    "email": "alonso.espinel52@icloud.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  }
+]
