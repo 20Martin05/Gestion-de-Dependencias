@@ -1,36 +1,42 @@
 =========================================================================
-                    RELATÓRIO ESTATÍSTICO DE CONTATOS                    
+                    REPORTE ESTADÍSTICO DE CONTACTOS                     
 =========================================================================
 
-- TOTAL DE CONTATOS REGISTRADOS: 497
+- TOTAL DE CONTACTOS REGISTRADOS: 200
 
 
 -------------------------------------------------------------------------
-  DETALHAMENTO POR STATUS DE FAVORITOS:
+  DESGLOSE POR ESTADO DE FAVORITOS:
 -------------------------------------------------------------------------
-- Favoritos    : 249   (50,1%)
+- Favoritos    : 100   (50,0%)
 
-- Não Favoritos: 248   (49,9%)
+- No Favoritos : 100   (50,0%)
 
 
 -------------------------------------------------------------------------
-  DISTRIBUIÇÃO POR CATEGORIAS:
+  DISTRIBUCIÓN POR CATEGORÍAS:
 -------------------------------------------------------------------------
-- Universidade      : 72    (14,5%)
+- Clientes          : 29    (14,5%)
 
-- Emergências       : 71    (14,3%)
+- Otros             : 29    (14,5%)
 
-- Clientes          : 71    (14,3%)
+- Familia           : 29    (14,5%)
 
-- Outros            : 71    (14,3%)
+- Trabajo           : 29    (14,5%)
 
-- Família           : 71    (14,3%)
+- Universidad       : 28    (14,0%)
 
-- Trabalho          : 71    (14,3%)
+- Amigos            : 28    (14,0%)
 
-- Amigos            : 70    (14,1%)
+- Emergencias       : 28    (14,0%)
 
+
+-------------------------------------------------------------------------
+  IMPORTACIÓN Y EXPORTACIÓN:
+-------------------------------------------------------------------------
+- Contactos importados en esta sesión: 0
+- Contactos exportados en esta sesión: 200
 
 =========================================================================
-  Data de cálculo: 15 de nov. de 2026 15:07:04
+  Fecha de cálculo: 25 nov 2026, 19:19:33
 =========================================================================
