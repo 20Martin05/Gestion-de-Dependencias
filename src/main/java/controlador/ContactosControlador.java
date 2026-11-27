@@ -1,15 +1,14 @@
 package controlador;
 
+import modelo.Persona;
+import modelo.PersonaDAO;
+import vista.ventana;
+
+import javax.swing.*;
 import java.io.IOException;
 import java.util.List;
 import java.util.logging.Level;
 import java.util.logging.Logger;
-
-import javax.swing.JOptionPane;
-
-import modelo.Persona;
-import modelo.PersonaDAO;
-import vista.ventana;
 
 // Validación y operaciones CRUD sobre la lista de contactos. Muestra los mensajes al usuario.
 public class ContactosControlador {

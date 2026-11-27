@@ -20,12 +20,6 @@ public class VentanaUI extends JFrame {
 
     //Notificaciones Tiempo Real
     public final JLabel lbl_notificacion_real;
-
-    // Menú contextual
-    public JPopupMenu menuContactos;
-    public JMenuItem modificar;
-    public JMenuItem eliminar;
-
     // Componentes de Contactos
     public final JTextField txt_nombres;
     public final JTextField txt_telefono;
@@ -42,7 +36,6 @@ public class VentanaUI extends JFrame {
     public final JScrollPane scrLista;
     public final JTable lst_contactos;
     public final JProgressBar barra;
-
     // Componentes de Estadísticas
     public final JScrollPane scrEstadisticas;
     public final JTextArea tbl_estadisticas;
@@ -55,6 +48,10 @@ public class VentanaUI extends JFrame {
     public final JLabel lbl_telefono_id;
     public final JLabel lbl_categoria_id;
     public final JLabel lbl_buscar_id;
+    // Menú contextual
+    public JPopupMenu menuContactos;
+    public JMenuItem modificar;
+    public JMenuItem eliminar;
 
     public VentanaUI() {
         {

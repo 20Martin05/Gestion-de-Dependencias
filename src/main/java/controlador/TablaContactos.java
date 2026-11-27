@@ -1,15 +1,14 @@
 package controlador;
 
-import java.awt.Component;
-import java.util.List;
+import modelo.Persona;
+import vista.ventana;
 
-import javax.swing.JTable;
+import javax.swing.*;
 import javax.swing.table.DefaultTableCellRenderer;
 import javax.swing.table.DefaultTableModel;
 import javax.swing.table.TableRowSorter;
-
-import modelo.Persona;
-import vista.ventana;
+import java.awt.*;
+import java.util.List;
 
 // Gestiona el modelo, las columnas, los anchos, la ordenación y el renderizado de la tabla de contactos.
 public class TablaContactos {

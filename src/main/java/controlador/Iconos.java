@@ -1,14 +1,12 @@
 package controlador;
 
-import java.awt.Component;
-import java.awt.Image;
+import vista.ventana;
+
+import javax.swing.*;
+import java.awt.*;
 import java.net.URL;
 import java.util.HashMap;
 import java.util.Map;
-
-import javax.swing.*;
-
-import vista.ventana;
 
 // Carga iconos de botones y categorías, y configura el renderer del combo de categorías.
 public class Iconos {

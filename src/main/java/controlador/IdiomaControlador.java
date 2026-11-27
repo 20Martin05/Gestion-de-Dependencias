@@ -1,10 +1,10 @@
 package controlador;
 
+import vista.ventana;
+
 import java.util.List;
 import java.util.Locale;
 import java.util.function.Consumer;
-
-import vista.ventana;
 
 // Gestiona el combo de idiomas y notifica el cambio de Locale.
 public class IdiomaControlador {
@@ -19,6 +19,14 @@ public class IdiomaControlador {
         this.alCambiar = alCambiar;
     }
 
+    public static Locale localeDe(String idioma) {
+        return switch (idioma) {
+            case "English" -> Locale.of("en");
+            case "Português" -> Locale.of("pt");
+            default -> Locale.of("es");
+        };
+    }
+
     public void configurar() {
         delegado.cmb_idiomas.removeAllItems();
         for (String idioma : IDIOMAS) {
@@ -28,13 +36,5 @@ public class IdiomaControlador {
             String sel = (String) delegado.cmb_idiomas.getSelectedItem();
             if (sel != null) alCambiar.accept(localeDe(sel));
         });
-    }
-
-    public static Locale localeDe(String idioma) {
-        return switch (idioma) {
-            case "English" -> Locale.of("en");
-            case "Português" -> Locale.of("pt");
-            default -> Locale.of("es");
-        };
     }
 }

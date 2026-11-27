@@ -11,7 +11,8 @@ public final class CategoriasControlador {
             ResourceBundle.getBundle("messages", Locale.of("en")),
             ResourceBundle.getBundle("messages", Locale.of("pt")));
 
-    private CategoriasControlador() {}
+    private CategoriasControlador() {
+    }
 
     // "Família", "Familia" o "familia" -> "familia". Si no coincide con nada, devuelve el valor original.
     public static String clave(String valor) {

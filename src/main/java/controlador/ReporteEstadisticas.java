@@ -1,5 +1,7 @@
 package controlador;
 
+import modelo.Persona;
+
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -8,13 +10,7 @@ import java.nio.file.Paths;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.time.format.FormatStyle;
-import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Locale;
-import java.util.Map;
-import java.util.ResourceBundle;
-
-import modelo.Persona;
+import java.util.*;
 
 // Genera el texto del reporte estadístico según el idioma activo y lo guarda en disco.
 public class ReporteEstadisticas {

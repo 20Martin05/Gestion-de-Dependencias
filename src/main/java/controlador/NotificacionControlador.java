@@ -3,7 +3,7 @@ package controlador;
 import vista.ventana;
 
 import javax.swing.*;
-import java.awt.Color;
+import java.awt.*;
 
 public class NotificacionControlador extends Thread {
     private static final Object LOCK = new Object();

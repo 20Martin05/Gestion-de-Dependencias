@@ -8,7 +8,7 @@ import modelo.Persona;
 import modelo.PersonaDAO;
 import vista.ventana;
 
-import javax.swing.SwingWorker;
+import javax.swing.*;
 import java.net.URI;
 import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
