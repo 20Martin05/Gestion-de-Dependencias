@@ -38,7 +38,7 @@ public class VentanaUI extends JFrame {
     public final JButton btn_eliminar;
     public final JButton btn_exportar;
     public final JButton btn_importar;
-    public final JButton btn_limpiar;
+    public final JButton btn_generar;
     public final JScrollPane scrLista;
     public final JTable lst_contactos;
     public final JProgressBar barra;
@@ -162,12 +162,13 @@ public class VentanaUI extends JFrame {
             btn_importar.setForeground(new Color(-1));
             btn_importar.setText("IMPORTAR");
             panelContactos.add(btn_importar, new GridConstraints(4, 2, 1, 1, GridConstraints.ANCHOR_CENTER, GridConstraints.FILL_HORIZONTAL, GridConstraints.SIZEPOLICY_CAN_SHRINK | GridConstraints.SIZEPOLICY_CAN_GROW, GridConstraints.SIZEPOLICY_FIXED, null, new Dimension(125, 36), null, 0, false));
-            btn_limpiar = new JButton();
-            btn_limpiar.setBackground(new Color(-2816263));
-            Font btn_limpiarFont = this.$$$getFont$$$("Segoe UI", Font.BOLD, 12, btn_limpiar.getFont());
-            if (btn_limpiarFont != null) btn_limpiar.setFont(btn_limpiarFont);
-            btn_limpiar.setText("LIMPIAR");
-            panelContactos.add(btn_limpiar, new GridConstraints(4, 3, 1, 1, GridConstraints.ANCHOR_CENTER, GridConstraints.FILL_HORIZONTAL, GridConstraints.SIZEPOLICY_CAN_SHRINK | GridConstraints.SIZEPOLICY_CAN_GROW, GridConstraints.SIZEPOLICY_FIXED, null, new Dimension(125, 36), null, 0, false));
+            btn_generar = new JButton();
+            btn_generar.setBackground(new Color(-2816263));
+            Font btn_generarFont = this.$$$getFont$$$("Segoe UI", Font.BOLD, 12, btn_generar.getFont());
+            if (btn_generarFont != null) btn_generar.setFont(btn_generarFont);
+            btn_generar.setForeground(new Color(-1));
+            btn_generar.setText("GENERAR");
+            panelContactos.add(btn_generar, new GridConstraints(4, 3, 1, 1, GridConstraints.ANCHOR_CENTER, GridConstraints.FILL_HORIZONTAL, GridConstraints.SIZEPOLICY_CAN_SHRINK | GridConstraints.SIZEPOLICY_CAN_GROW, GridConstraints.SIZEPOLICY_FIXED, null, new Dimension(125, 36), null, 0, false));
             barra = new JProgressBar();
             barra.setBackground(new Color(-1776412));
             Font barraFont = this.$$$getFont$$$("Segoe UI", Font.BOLD, 11, barra.getFont());
@@ -225,7 +226,7 @@ public class VentanaUI extends JFrame {
             btn_exportar_reporte.setBackground(new Color(-13154433));
             Font btn_exportar_reporteFont = this.$$$getFont$$$("Segoe UI", Font.BOLD, 11, btn_exportar_reporte.getFont());
             if (btn_exportar_reporteFont != null) btn_exportar_reporte.setFont(btn_exportar_reporteFont);
-            btn_exportar_reporte.setForeground(new Color(-1));
+            btn_exportar_reporte.setForeground(new Color(-16777216));
             btn_exportar_reporte.setText("EXPORTAR");
             panelEstadisticas.add(btn_exportar_reporte, new GridConstraints(1, 2, 1, 1, GridConstraints.ANCHOR_CENTER, GridConstraints.FILL_HORIZONTAL, GridConstraints.SIZEPOLICY_CAN_SHRINK | GridConstraints.SIZEPOLICY_CAN_GROW, GridConstraints.SIZEPOLICY_WANT_GROW, null, new Dimension(110, 36), null, 0, false));
             btn_limpiar_estadisticas = new JButton();
