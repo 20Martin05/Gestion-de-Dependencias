@@ -29,12 +29,19 @@ public class GeneradorContactosControlador extends SwingWorker<List<Persona>, Vo
     private final List<Persona> contactos;
     private final List<Persona> contactosIniciales;
     private final IntConsumer alCompletar;
+    private final Runnable alFinalizar;
 
     public GeneradorContactosControlador(ventana delegado, List<Persona> contactos, IntConsumer alCompletar) {
+        this(delegado, contactos, alCompletar, null);
+    }
+
+    public GeneradorContactosControlador(ventana delegado, List<Persona> contactos,
+                                         IntConsumer alCompletar, Runnable alFinalizar) {
         this.delegado = delegado;
         this.contactos = contactos;
         this.contactosIniciales = new ArrayList<>(contactos);
         this.alCompletar = alCompletar;
+        this.alFinalizar = alFinalizar;
     }
 
     @Override
@@ -163,6 +170,8 @@ public class GeneradorContactosControlador extends SwingWorker<List<Persona>, Vo
         } catch (ExecutionException e) {
             new NotificacionControlador(delegado, "msg.notificacion.importado.error",
                     "Error al generar contactos desde la API", true).start();
+        } finally {
+            if (alFinalizar != null) alFinalizar.run();
         }
     }
 }

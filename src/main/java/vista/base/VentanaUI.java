@@ -122,7 +122,7 @@ public class VentanaUI extends JFrame {
             if (txt_telefonoFont != null) txt_telefono.setFont(txt_telefonoFont);
             txt_telefono.setForeground(new Color(-14540254));
             panelContactos.add(txt_telefono, new GridConstraints(3, 0, 1, 1, GridConstraints.ANCHOR_WEST, GridConstraints.FILL_HORIZONTAL, GridConstraints.SIZEPOLICY_WANT_GROW, GridConstraints.SIZEPOLICY_FIXED, null, new Dimension(160, 34), null, 0, false));
-            cmb_categoria = new JComboBox();
+            cmb_categoria = new JComboBox<>();
             cmb_categoria.setBackground(new Color(-1));
             Font cmb_categoriaFont = this.$$$getFont$$$("Segoe UI", Font.PLAIN, 13, cmb_categoria.getFont());
             if (cmb_categoriaFont != null) cmb_categoria.setFont(cmb_categoriaFont);
@@ -188,7 +188,7 @@ public class VentanaUI extends JFrame {
             lst_contactos.setSelectionBackground(new Color(-15108422));
             lst_contactos.setSelectionForeground(new Color(-1));
             scrLista.setViewportView(lst_contactos);
-            cmb_idiomas = new JComboBox();
+            cmb_idiomas = new JComboBox<>();
             panelContactos.add(cmb_idiomas, new GridConstraints(2, 2, 1, 1, GridConstraints.ANCHOR_WEST, GridConstraints.FILL_HORIZONTAL, GridConstraints.SIZEPOLICY_CAN_GROW, GridConstraints.SIZEPOLICY_FIXED, null, null, null, 0, false));
             chb_favorito = new JCheckBox();
             chb_favorito.setBackground(new Color(-1));
