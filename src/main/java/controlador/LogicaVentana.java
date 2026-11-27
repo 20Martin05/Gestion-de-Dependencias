@@ -41,6 +41,7 @@ public class LogicaVentana implements ActionListener, ListSelectionListener, Ite
 	private ExportacionControlador  exportacion;
 	private NotificacionControlador notificacion;
 	private ImportacionControlador importacion;
+	private GeneradorContactosControlador generador;
 	private int contactosImportados;
 	private int contactosExportados;
 	private String categoria = "";
@@ -86,7 +87,7 @@ public class LogicaVentana implements ActionListener, ListSelectionListener, Ite
 
 	private void registrarEventos() {
 		for (JButton b : List.of(delegado.btn_add, delegado.btn_eliminar, delegado.btn_modificar,
-				delegado.btn_exportar, delegado.btn_importar, delegado.btn_limpiar,
+				delegado.btn_exportar, delegado.btn_importar, delegado.btn_generar,
 				delegado.btn_actualizar_estadisticas, delegado.btn_limpiar_estadisticas,
 				delegado.btn_exportar_reporte)) {
 			b.addActionListener(this);
@@ -271,9 +272,16 @@ public class LogicaVentana implements ActionListener, ListSelectionListener, Ite
 			exportarLista();
 		} else if (origen == delegado.btn_importar) {
 			importarLista();
-		} else if (origen == delegado.btn_limpiar) {
-			limpiarCampos();
-			new NotificacionControlador(delegado, "msg.notificacion.campos.limpiados", t("msg.notificacion.campos.limpiados", "Campos limpiados con éxito")).start();
+		} else if (origen == delegado.btn_generar) {
+			setAccionesContactosDisponibles(false);
+			new GeneradorContactosControlador(
+					delegado,
+					contactos.getContactos(),
+					cantidad -> {
+						registrarImportacion(cantidad);
+						setAccionesContactosDisponibles(true);
+					}
+			).execute();
 		} else if (origen == delegado.btn_actualizar_estadisticas) {
 			mostrarReporte();
 			new NotificacionControlador(delegado, "msg.notificacion.estadisticas.actualizadas", t("msg.notificacion.estadisticas.actualizadas", "Estadísticas actualizadas con éxito")).start();
